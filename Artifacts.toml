@@ -1,35 +1,35 @@
 [[JuliaNVTXCallbacks]]
 arch = "aarch64"
-git-tree-sha1 = "65f6b423cbdfde46a2f37e24e21c555323ff6dfa"
+git-tree-sha1 = "64a055d03a2601cc5a2575a05ce3f2f86af3532f"
 libc = "glibc"
 os = "linux"
 
     [[JuliaNVTXCallbacks.download]]
-    sha256 = "2cef47f4d482592492d6dab803483ee948178f8f1583b50d4e71e2715b4e3d2c"
-    url = "https://github.com/JuliaBinaryWrappers/JuliaNVTXCallbacks_jll.jl/releases/download/JuliaNVTXCallbacks-v0.2.1+0/JuliaNVTXCallbacks.v0.2.1.aarch64-linux-gnu.tar.gz"
+    sha256 = "c7af26d1d02bd6b2bd5c374249fac736bbc994829b07d63416d88f83b7225bd5"
+    url = "https://github.com/JuliaBinaryWrappers/JuliaNVTXCallbacks_jll.jl/releases/download/JuliaNVTXCallbacks-v0.2.2+0/JuliaNVTXCallbacks.v0.2.2.aarch64-linux-gnu.tar.gz"
 [[JuliaNVTXCallbacks]]
 arch = "powerpc64le"
-git-tree-sha1 = "6c1334ef239d129dc4550f4959cd298d97e4d9ec"
+git-tree-sha1 = "450d3d7afe9a9bb043c3c777cfff81de97df2adf"
 libc = "glibc"
 os = "linux"
 
     [[JuliaNVTXCallbacks.download]]
-    sha256 = "39a6f5facc71525881675f5f0f016db5f1d05a7767f1f0540395e0337f3e3ddb"
-    url = "https://github.com/JuliaBinaryWrappers/JuliaNVTXCallbacks_jll.jl/releases/download/JuliaNVTXCallbacks-v0.2.1+0/JuliaNVTXCallbacks.v0.2.1.powerpc64le-linux-gnu.tar.gz"
+    sha256 = "e7df471f85e1d965e7aa59217587d749da72788bfdb7584289d5cfcb65494f8b"
+    url = "https://github.com/JuliaBinaryWrappers/JuliaNVTXCallbacks_jll.jl/releases/download/JuliaNVTXCallbacks-v0.2.2+0/JuliaNVTXCallbacks.v0.2.2.powerpc64le-linux-gnu.tar.gz"
 [[JuliaNVTXCallbacks]]
 arch = "x86_64"
-git-tree-sha1 = "ff17ab283d1f7456123711f21d8b1d7e852f8024"
+git-tree-sha1 = "9af30da83fd2dcb5381346f344ed67a6549f2557"
 libc = "glibc"
 os = "linux"
 
     [[JuliaNVTXCallbacks.download]]
-    sha256 = "1b483ff465096e0bca50d66c296a7d5b5fd9007112ff54d4da14193590818953"
-    url = "https://github.com/JuliaBinaryWrappers/JuliaNVTXCallbacks_jll.jl/releases/download/JuliaNVTXCallbacks-v0.2.1+0/JuliaNVTXCallbacks.v0.2.1.x86_64-linux-gnu.tar.gz"
+    sha256 = "dba3160be41a2b6662c3bdc3dff5d81012e525f66aa607a1dae850d52ace1b8b"
+    url = "https://github.com/JuliaBinaryWrappers/JuliaNVTXCallbacks_jll.jl/releases/download/JuliaNVTXCallbacks-v0.2.2+0/JuliaNVTXCallbacks.v0.2.2.x86_64-linux-gnu.tar.gz"
 [[JuliaNVTXCallbacks]]
 arch = "x86_64"
-git-tree-sha1 = "3ea9f3a9f9de597799a4530209707507f3f0d19a"
+git-tree-sha1 = "a73a09bf37499543d98fc201c4d4c0cc64e1bbf8"
 os = "windows"
 
     [[JuliaNVTXCallbacks.download]]
-    sha256 = "6225d12a2f05aba20539ee6d2665d57a2aad3bdd8aca950b4f358d0807559443"
-    url = "https://github.com/JuliaBinaryWrappers/JuliaNVTXCallbacks_jll.jl/releases/download/JuliaNVTXCallbacks-v0.2.1+0/JuliaNVTXCallbacks.v0.2.1.x86_64-w64-mingw32.tar.gz"
+    sha256 = "f44528867e83c663f8cd3d2d09f86e9414899a869590622b06fbac0a593b0cba"
+    url = "https://github.com/JuliaBinaryWrappers/JuliaNVTXCallbacks_jll.jl/releases/download/JuliaNVTXCallbacks-v0.2.2+0/JuliaNVTXCallbacks.v0.2.2.x86_64-w64-mingw32.tar.gz"

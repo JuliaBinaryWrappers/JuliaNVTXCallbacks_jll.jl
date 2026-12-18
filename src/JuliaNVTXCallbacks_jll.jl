@@ -5,5 +5,5 @@ using Base: UUID
 import JLLWrappers
 
 JLLWrappers.@generate_main_file_header("JuliaNVTXCallbacks")
-JLLWrappers.@generate_main_file("JuliaNVTXCallbacks", UUID("9c1d0b0a-7046-5b2e-a33f-ea22f176ac7e"))
+JLLWrappers.@generate_main_file("JuliaNVTXCallbacks", Base.UUID("9c1d0b0a-7046-5b2e-a33f-ea22f176ac7e"))
 end  # module JuliaNVTXCallbacks_jll
